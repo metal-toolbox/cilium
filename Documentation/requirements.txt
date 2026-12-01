@@ -5,7 +5,7 @@ sphinx-autobuild==2021.3.14
 # Custom theme, forked from Read the Docs
 sphinx-rtd-theme-cilium @ git+https://github.com/cilium/sphinx_rtd_theme.git@98b0d4664556de6b5ab94e5abcff5d35246a7c46
 # We use semver to parse Cilium's version in the config file
-semver==3.0.4
+semver==3.1.3
 # Sphinx extensions
 myst-parser==5.0.0
 sphinx-tabs==3.5.0
